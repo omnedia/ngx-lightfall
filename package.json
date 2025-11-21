@@ -1,0 +1,26 @@
+{
+  "name": "@omnedia/ngx-lightfall",
+  "description": "An angular component library to create an animated light waterfall effect.",
+  "version": "4.0.0",
+  "peerDependencies": {
+    "@angular/common": "21.0.0",
+    "@angular/core": "21.0.0",
+    "three": "^0.177.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false,
+  "keywords": [
+    "npm",
+    "effect",
+    "animation",
+    "light",
+    "beam"
+  ],
+  "repository": {
+    "url": "https://github.com/omnedia/ngx-lightfall"
+  },
+  "author": "Markus Block (markus.block@omnedia.com)",
+  "license": "MIT"
+}
