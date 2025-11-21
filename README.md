@@ -1,5 +1,12 @@
 # ngx-lightfall
 
+<a href="https://ngxui.com" target="_blank" style="display: flex;gap: .5rem;align-items: center;cursor: pointer; padding: 0 0 0 0; height: fit-content;">
+  <img src="https://ngxui.com/assets/img/ngxui-logo.png" style="width: 64px;height: 64px;">
+</a>
+
+This Library is part of the NGXUI ecosystem. <br>
+View all available components at https://ngxui.com
+
 `@omnedia/ngx-lightfall` is an Angular component that renders a dynamic volumetric light‑beam effect using WebGL and
 custom GLSL shaders. It supports mouse‑reactive tilt, adaptive performance scaling, animated wisps, fog, and extensive
 configuration.
